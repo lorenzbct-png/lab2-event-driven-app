@@ -5,7 +5,7 @@ def load_config():
         return json.load(file)
 
 def show_menu():
-    print("\n--- Main Menu ---")
+    print("\n=== Application Menu ===")
     print("1. Show App Info")
     print("2. Greet User")
     print("3. Exit")
